@@ -1,16 +1,14 @@
 # Urban Dynamics
 
-[View the project on Rodrigo Gallardo’s website](https://www.rodrigogallardo.com/urban-dynamics) · [Grasshopper definition](<grasshopper/SCRIPT%20FOR%20OPTIMIZING%20SKATE%20RAMPS.gh>)
-
-How should a ledge carry a landing? The study varies the riding surface and its supporting truss, comparing material use with the largest axial force in a member. A park plan links individual obstacles into approaches, slides, and rollaways.
+A skate ledge’s riding surface and supporting truss change together. The Grasshopper study compares material use against the largest axial force in a member.
 
 ![Physical study of the geometry of a skate obstacle.](images/urban-physical-model.webp)
 
-The original MIT workshop used Rhino, Grasshopper, and Karamba3D. The portfolio documents the source profiles and offers an interactive truss comparison. A later motion study at the MIT.nano Immersion Lab follows an ollie from takeoff to landing.
+[Rhino and Grasshopper recording](https://video.wixstatic.com/video/8c6b75_d8e53eb1018c41a5b3d63989718f0899/480p/mp4/file.mp4) · [Leif’s ollie · MIT.nano](https://video.wixstatic.com/video/8c6b75_edc88b27abc44c7b86fed60cfc5b47bc/720p/mp4/file.mp4)
 
-## Reading the force in a ramp truss
+## Truss model
 
-The graph assembles the linear elements, supports, and loads into a Karamba3D model. After analysis, it takes the absolute value of each member’s normal force so tensile and compressive magnitudes can be compared.
+[Grasshopper definition](<grasshopper/SCRIPT%20FOR%20OPTIMIZING%20SKATE%20RAMPS.gh>). The graph uses Karamba3D 3.1, Nautilus 1.9.7, and Pufferfish 3.0. Reconnect the ramp profile, supports, and loads before comparing variants.
 
 | Component output | Connected input |
 | --- | --- |
@@ -19,6 +17,6 @@ The graph assembles the linear elements, supports, and loads into a Karamba3D mo
 | `Analyse (Karamba3D) · Analysed Model` | `Beam Forces (Karamba3D) · Analysed Model` |
 | `Beam Forces (Karamba3D) · Normal Force [kN]` | `Absolute · Value` |
 
-The archived definition records Karamba3D 3.1, Nautilus 1.9.7, and Pufferfish 3.0. Reconnect the ramp profile and check the supports and loads before comparing force values.
+[Portfolio](https://www.rodrigogallardo.com/urban-dynamics)
 
 **Project** · Rodrigo Gallardo, MIT 4.184, Fall 2024. Instructor · Mark Goulthorpe.
