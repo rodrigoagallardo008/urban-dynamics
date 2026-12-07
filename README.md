@@ -4,6 +4,8 @@
 
 How should a ledge carry a landing? The study varies the riding surface and its supporting truss, comparing material use with the largest axial force in a member. A park plan links individual obstacles into approaches, slides, and rollaways.
 
+![Physical study of the geometry of a skate obstacle.](images/urban-physical-model.webp)
+
 The original MIT workshop used Rhino, Grasshopper, and Karamba3D. The portfolio documents the source profiles and offers an interactive truss comparison. A later motion study at the MIT.nano Immersion Lab follows an ollie from takeoff to landing.
 
 ## Reading the force in a ramp truss
